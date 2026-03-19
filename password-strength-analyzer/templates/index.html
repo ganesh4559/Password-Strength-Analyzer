@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Password Strength Analyzer</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="box">
+    <h2>Password Strength Analyzer</h2>
+
+    <!-- Password Input -->
+    <input type="password" id="password"
+           placeholder="Enter password"
+           onkeyup="checkStrength()">
+
+    <!-- Show Password Option -->
+    <label>
+        <input type="checkbox" onclick="togglePassword()">
+        Show Password
+    </label>
+
+    <br><br>
+
+    <!-- Check Button -->
+    <button onclick="checkStrength()">Check Strength</button>
+
+    <!-- Strength Bar -->
+    <div class="bar">
+        <div id="progress"></div>
+    </div>
+
+    <p id="percent">Strength: 0%</p>
+    <p id="time">Crack Time: -</p>
+
+    <ul id="warnings"></ul>
+
+    <p><b>Suggested Password:</b></p>
+    <p id="suggestion"></p>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
